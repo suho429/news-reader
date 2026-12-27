@@ -136,6 +136,7 @@ export function HeadlinesList({
             src={imgSrc}
             alt={currentArticle.title}
             className="featured-image"
+            referrerPolicy="no-referrer"
             onError={() => {
               if (imgSrc !== FALLBACK_IMAGE) {
                 setImgSrc(FALLBACK_IMAGE);

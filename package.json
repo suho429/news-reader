@@ -2,7 +2,11 @@
   "name": "news-reader",
   "private": true,
   "version": "1.0.0",
+  "type": "module",
   "description": "Flipboard-style News Reader powered by NewsAPI.org with React, Vite, TypeScript, and Express proxy",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "server:install": "npm --prefix server install",
     "web:install": "npm --prefix web install",

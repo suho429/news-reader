@@ -40,3 +40,7 @@ Removed placeholder articles (`title === "[Removed]"`) and entries without a `ur
 
 - The API key is sent strictly via the `X-Api-Key` HTTP header and never included in URLs, responses, or server logs.
 - Never commit `.env` files to version control.
+
+## Vercel Deployment
+
+When deployed to Vercel, `/api/health` and `/api/news` are served by Vercel Serverless Functions (`api/health.js`, `api/news.js`) sharing the same logic in `lib/newsService.js`. Set `NEWSAPI_KEY` in **Vercel Project Settings → Environment Variables**.
