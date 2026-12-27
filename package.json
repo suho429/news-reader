@@ -1,0 +1,17 @@
+{
+  "name": "news-reader",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Flipboard-style News Reader powered by NewsAPI.org with React, Vite, TypeScript, and Express proxy",
+  "scripts": {
+    "server:install": "npm --prefix server install",
+    "web:install": "npm --prefix web install",
+    "server:dev": "npm --prefix server run dev",
+    "web:dev": "npm --prefix web run dev",
+    "dev": "concurrently -n SERVER,WEB -c cyan,magenta \"npm run server:dev\" \"npm run web:dev\"",
+    "build": "npm --prefix web run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
